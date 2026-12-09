@@ -1,0 +1,20 @@
+# ==============================================================================
+# Known AprilTag Positions in Robot Base Frame (Example Layout)
+# Units: meters
+# ==============================================================================
+
+# Replace this with the actual measured black-square size of your printed tags
+tag_size: 0.048   # e.g. 48 mm → 0.048 m
+
+tags:
+  # Tag 0: mounted on robot base, ~10 cm in front of base_link origin
+  0: [0.10,  0.00, 0.00]
+
+  # Tag 2: workspace tag A, ~30 cm in front, 10 cm to the left
+  2: [0.30, -0.10, 0.00]
+
+  # Tag 3: workspace tag B, ~30 cm in front, 10 cm to the right
+  3: [0.30,  0.10, 0.00]
+
+
+
